@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Записка на фасаде / ://ÖХОТА</title>
+<link rel="stylesheet" href="vendor/pannellum.css">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;height:100dvh;background:#242422;color:#edebe4;display:flex;flex-direction:column;font:13px/1.35 Arial,sans-serif}
+main{position:relative;overflow:hidden;flex:1}
+#live,#square,#layer{position:absolute;inset:0}
+#layer{z-index:2;pointer-events:none;clip-path:inset(40px 42px 38px 8px)}
+#note{display:flex;align-items:center;gap:12px;width:180px;height:110px;transform-origin:0 0;padding:14px;color:#24211a;background:#f5e5be;border:1px solid #a48f68;box-shadow:1px 3px 4px #18170f55;font:800 17px/1.05 monospace}
+#note strong{font:900 46px/.9 Arial;color:#252edc}#note b{display:block;font-size:23px;margin-top:7px}
+footer{padding:7px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+button{color:white;background:transparent;font-weight:bold;padding:11px;border:1px solid #aaa;cursor:pointer;white-space:nowrap}a{color:inherit}
+#photo{position:absolute;inset:0;background:#242422 url(assets/street.jpg) center/contain no-repeat;display:grid;place-items:center}
+#photo button{background:#f5e5be;color:#222def;font-size:18px;transform:translate(59px,16px) rotate(-4deg)}
+</style></head>
+<body><main id="viewport"><div id="live" hidden></div><div id="square" hidden></div>
+<div id="layer"><div id="note" hidden><strong>Ö</strong><span>КОД<b>ЛИНИЯ</b></span></div></div>
+<div id="photo" hidden><button aria-label="Прочитать записку">Ö</button></div></main>
+<footer><span id="status" role="status">Открываем панораму…</span><button id="reset" hidden>На старт</button></footer>
+<script src="vendor/pannellum.js"></script><script type="module" src="facade.js"></script>
+</body></html>
