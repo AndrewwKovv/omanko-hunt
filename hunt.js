@@ -44,7 +44,7 @@ function copyPanel(text, action, note = '') {
   </div>`;
 }
 
-const facadeDemo = './facade.html';
+const facadeDemo = './facade.html?v=myas1';
 
 function checkStreetAnswer(expected, hint) {
   const form = task.querySelector('form');
@@ -62,11 +62,11 @@ function renderFacade() {
       <img src="assets/street.jpg" width="1600" height="900" alt="" loading="lazy">
       <button class="action facade-open" type="button">Открыть панораму</button>
     </div>
-    <div class="panorama-footer"><span>Москва / 360°</span><a href="${facadeDemo}" target="_blank" rel="noopener noreferrer">Открыть отдельно</a></div>
-  </div>${copyPanel('На одном из фасадов спрятана записка с буквой Ö. Осмотритесь в панораме и введите слово с записки.', `<form class="entry">
+    <div class="panorama-footer"><span>Москва / Мясницкая</span><a href="${facadeDemo}" target="_blank" rel="noopener noreferrer">Открыть отдельно</a></div>
+  </div>${copyPanel('На фасаде на Мясницкой спрятана записка с буквой Ö. Осмотритесь в панораме и введите слово с записки.', `<form class="entry">
     <label for="facade-answer">Слово с записки</label><input id="facade-answer" name="answer" type="text" maxlength="32" autocomplete="off" spellcheck="false" required>
     <button class="action" type="submit">Проверить</button>
-  </form>`, 'Записка видна с точки старта. Приблизьте фасад, чтобы прочитать слово. Если потеряли записку, нажмите «На старт».')}`;
+  </form>`, 'Записка видна с точки старта. Приблизьте фасад, чтобы прочитать слово. По стрелкам можно пройти дальше по улице. Если потеряли записку, нажмите «На старт».')}`;
 
   task.querySelector('.facade-open').addEventListener('click', () => {
     const frame = document.createElement('iframe');
